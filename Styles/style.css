@@ -1,0 +1,486 @@
+/* ----- Including Fonts ----- */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+
+/* ----- Boiler Plate Code ----- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+    background-color: #010100;
+    overflow-x: hidden;
+}
+/* ---- loader ---- */
+#loader{
+    width: 100%;
+    height: 100vh;
+    background-color: #010100;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#loader h1{
+    font-family: "Archivo", sans-serif;
+    font-size: 1.2vw;
+    font-weight: 100;
+}
+/* ----- nav bar ------- */
+nav{
+    width: 100%;
+    height: 90px;
+    position: fixed;
+    z-index: 99;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1vw 2vw;
+    background-color: rgba(0, 0, 0, 0.171);
+    backdrop-filter: blur(8px);
+}
+.logo{
+    width: 2.4vw;
+    filter: grayscale(1);
+}
+.nav-part-2 h2{
+    font-family: "Archivo", sans-serif;
+    font-size: 1vw;
+    font-weight: 300;
+    color: #777777d1;
+}
+
+/* ------ Hero Section ------- */
+.hero-sec{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 50px;
+    padding: 4vw;
+    padding-bottom: 0vw;
+}
+.hero-sec .hero-back{
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    transform: scaleX(-1);
+}
+.hero-sec h1{
+    font-family: "Archivo", sans-serif;
+    font-size: 4vw;
+    font-weight: 100;
+    line-height: 4.3vw;
+    letter-spacing: -2px;
+
+    position: relative;
+    z-index: 2;
+}
+.line{
+    width: 400px;
+    border-top: 1px solid #78787874;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* ---- About Section -------- */
+
+.about{
+    position: relative;
+    z-index: 30;
+    height: 300px;
+    width: 100%;
+    background-color: #010100;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 4vw;
+}
+.about h1{
+    font-size: 2.4vw;
+    font-weight: 300;
+}
+.about p{
+    width: 40%;
+    color: #b7b7b7;
+    font-size: 1.1vw;
+    line-height: 1.5vw;
+}
+
+/* ----- exp section ---- */
+.exp{
+    width: 96vw;
+    margin-left: 2vw;
+    border-radius: 50px;
+    height: 50vh;
+    background-color: #090909;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* gap: 40px; */
+}
+.exp div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    width: 20%;
+    height: 80%;
+}
+.exp div h1{
+    font-family: "Archivo", sans-serif;
+    font-weight: 200;
+    color: #f1f1f1;
+    font-size: 3.3vw;
+}
+.exp div p{
+    font-family: "Archivo", sans-serif;
+    font-weight: 300;
+    color: #797979;
+}
+/* -------- ball sec ---- */
+.ball{
+    height: 100vh;
+    width: 100%;
+}
+.ball video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+/* ------ Services Section ------- */
+.services{
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    padding: 4vw;
+    background-color: #010100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+.service{
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 3vw 2vw;
+    border-bottom: 0.5px solid #797979c1;
+    overflow: hidden;
+}
+.service h2{
+    font-weight: 200;
+    font-size: 2vw;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.service span img{
+    width: 3.2vw;
+}
+.service p{
+    font-size: 1.3vw;
+    Color: #797979;
+    font-weight: 300;
+    width: 50%;
+}
+.service::before{
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #7979791d;
+    transition: all 1s ease;
+}
+.service:hover::before{
+    top: 0;
+}
+
+/* -------- Why Us Section ------- */
+
+.Why-us{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-color: #010100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Why-us h1{
+    font-size: 5vw;
+    font-weight: 200;
+    color: #f1f1f1;
+    font-family: "Archivo", sans-serif;
+}
+.ad1{
+    top: 100%;
+    left: 5vw;
+}
+.ad2{
+    top: 100%;
+    right: 5vw;
+}
+.ad3{
+    top: 100%;
+    left: 5vw;
+}
+.advantage{
+    position: absolute;
+    height: 80vh;
+    width: 40vw;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+}
+.advantage img{
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    background-color: #7979794e;
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+}
+.advantage h4{
+    font-size: 1.1vw;
+    font-weight: 300;
+    width: 100%;
+    text-align: center;
+    padding: 8px 20px;
+    border-radius: 50px;
+    background-color: #7979794e;
+    backdrop-filter: blur(10px);
+}
+.advantage p{
+    width: 50%;
+    font-size: 1.1vw;
+    font-weight: 300;
+    color:#797979;
+}
+
+/* --------- CTA Section --------- */
+.cta{
+    position: relative;
+    height: 150vh;
+    width: 100%;
+    padding: 1vw;
+    background-color: #010100;
+}
+.cta-back{
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    border-radius: 16px;
+}
+.cta-back-vid{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+    transform: rotate(180deg);
+    border-radius: 16px;
+}
+.cta-form{
+    position: absolute;
+    bottom: -90%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 80vh;
+    width: 85vw;
+    border-radius: 16px;
+    background-color: #010100;
+    display: flex;
+    overflow: hidden;
+}
+.cta-form-left{
+    width: 50%;
+    height: 100%;
+    padding: 5vw 2vw;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+.cta-form-left h2{
+    font-family: "Archivo", sans-serif;
+    font-weight: 200;
+    font-size: 2.4vw;
+}
+
+.cta-form-right {
+    width: 50%;
+    height: 100%;
+    padding: 5vw 2vw;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0 auto;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+}
+
+
+#contact-form input{
+    width: 100%;
+    padding: 1.4vw;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc57;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: transparent;
+}
+#contact-form textarea {
+    width: 100%;
+    height: 100%;
+    padding: 1.4vw;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc57;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: transparent;
+    overflow: auto;
+    resize: none;
+}
+#contact-form textarea::-webkit-scrollbar {
+    width: 8px; 
+}
+
+#contact-form textarea::-webkit-scrollbar-track {
+    background: #000000; 
+}
+
+#contact-form textarea::-webkit-scrollbar-thumb {
+    background: #888; 
+    border-radius: 10px; 
+}
+
+#contact-form textarea::-webkit-scrollbar-thumb:hover {
+    background: #555; 
+}
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+    background-color: transparent !important;
+    -webkit-text-fill-color: #fff !important;
+    transition: background-color 5000s ease-in-out 0s, color 5000s ease-in-out 0s;
+}
+#contact-form button {
+    position: relative;
+    padding: 10px 15px;
+    background: transparent;
+    border: 1px solid #cccccc57;
+    border-radius: 50px;
+    color: white;
+    font-size: 1.2vw;
+    font-weight: 300;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    overflow: hidden;
+}
+#contact-form button::before{
+    opacity: 0;
+    content: "";
+    position: absolute;
+    top: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: -1px -8px 62px 0px rgba(255, 255, 255, 0.363);
+    transition: all 1s ease;
+}
+#contact-form button:hover::before{
+    opacity: 1;
+}
+
+/* ------ Footer Transparent Section ---- */
+
+.footer-transparent{
+    height: 100vh;
+    width: 100%;
+    background-color: transparent;
+}
+
+
+/* ------ Footer ------- */
+footer{
+    background-color: #090909;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 95vh;
+    width: 96vw;
+    margin-left: 2vw;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+footer h5{
+    font-weight: 300;
+    color: #f1f1f1;
+    font-size: 1vw;
+}
+footer p{
+    font-weight: 300;
+    color: #797979;
+    font-size: 1vw;
+    width: 20vw;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+footer a{
+    text-decoration: none;
+    font-weight: 300;
+    color: #797979;
+    font-size: 1vw;
+
+}
